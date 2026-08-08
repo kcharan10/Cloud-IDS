@@ -1,0 +1,14 @@
+{
+  "name": "cloud-ids-aws-real-integration",
+  "version": "1.0.0",
+  "description": "Cloud IDS with AWS CloudTrail integration and optional AI analysis",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-cloudtrail": "^3.812.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2"
+  }
+}
